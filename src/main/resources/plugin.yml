@@ -1,0 +1,18 @@
+
+name: FajnyKody
+version: 1.0.0
+main: pl.fajnyminecraft.fajnykody.FajnyKody
+api-version: '1.21'
+
+commands:
+  kod:
+    description: Aktywacja kodu zakupowego
+    usage: /kod <kod>
+  kody:
+    description: Zarządzanie kodami
+    usage: /kody
+
+permissions:
+  fajnykody.admin:
+    description: Zarządzanie kodami
+    default: op
